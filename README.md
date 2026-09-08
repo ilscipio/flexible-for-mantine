@@ -1,3 +1,5 @@
+![Rating](https://img.shields.io/jetbrains/plugin/r/stars/32232) ![Downloads](https://img.shields.io/jetbrains/plugin/d/32232) ![Version](https://img.shields.io/jetbrains/plugin/v/32232)
+
 React component toolkit with smart completion, hover docs, drag-and-drop, auto-imports, and inspections for Mantine. 80+ components and 20+ hooks from @mantine/core, hooks, dates, charts, notifications, spotlight, carousel, dropzone, and more.
 
 ## Links
